@@ -32,7 +32,7 @@ I'm particularly interested in combining practical IT experience with programmin
 
 A bilingual professional portfolio featuring an interactive circuit board, practical IT utilities and automated browser testing.
 
-Technologies: HTML, CSS, JavaScript, Playwright, GitHub Actions
+**Technologies:** HTML, CSS, JavaScript, Playwright, GitHub Actions
 
 [Live website](https://tsakioan.com/) · [Source code](https://github.com/MrTsak/tsakioan-portfolio)
 
@@ -44,7 +44,7 @@ An educational machine learning project covering data preprocessing, statistical
 - Random Forest and Logistic Regression
 - Best test-set ROC-AUC of 0.963
 
-Technologies: Python, Pandas, NumPy, scikit-learn, JavaScript, D3.js, Observable Plot
+**Technologies:** Python, Pandas, NumPy, scikit-learn, JavaScript, D3.js, Observable Plot
 
 [Live application](https://tsakioan.com/projects/diabetes/) · [Source code](https://github.com/MrTsak/AI-Data-Analytics)
 
