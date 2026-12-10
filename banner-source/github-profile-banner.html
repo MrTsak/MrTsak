@@ -1,0 +1,133 @@
+<!doctype html>
+<!--
+  Editable source for github-profile-banner.png.
+
+  The banner is drawn at 1200 × 444 CSS pixels and exported at twice that size (2400 × 888).
+  To export it again, open this file in Chromium (or a Chromium-based browser) and take a
+  screenshot of the page at a 1200 × 444 viewport with a device scale factor of 2, for example
+  with Playwright:
+
+    page.setViewportSize({ width: 1200, height: 444 })   // in a context with deviceScaleFactor: 2
+    page.goto("file://…/banner-source/github-profile-banner.html")
+    page.screenshot({ path: "github-profile-banner.png" })
+
+  Fonts: DM Sans and Manrope, the fonts of tsakioan.com, from the files in fonts/. Both are
+  licensed under the SIL Open Font License 1.1 (fonts/DMSans-OFL.txt, fonts/Manrope-OFL.txt).
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>GitHub profile banner</title>
+    <style>
+      @font-face {
+        font-family: "DM Sans";
+        font-weight: 400 700;
+        src: url(fonts/dmsans-latin.woff2) format("woff2");
+      }
+      @font-face {
+        font-family: "Manrope";
+        font-weight: 400 800;
+        src: url(fonts/manrope-latin.woff2) format("woff2");
+      }
+      :root {
+        --bg: #101b2b;
+        --ink: #f1f5fc;
+        --soft: #c5d0df;
+        --muted: #93a3b9;
+        --accent: #86b9ff;
+        --trace: #263a55;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 444px;
+        overflow: hidden;
+        background: var(--bg);
+      }
+      .banner {
+        position: relative;
+        width: 1200px;
+        height: 444px;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      svg {
+        position: absolute;
+        inset: 0;
+      }
+      .trace {
+        fill: none;
+        stroke: var(--trace);
+        stroke-width: 2;
+      }
+      .pad {
+        fill: var(--bg);
+        stroke: var(--accent);
+        stroke-width: 2;
+        opacity: 0.55;
+      }
+      .content {
+        position: absolute;
+        left: 300px;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+      .name {
+        margin: 0;
+        font: 600 76px/1 "Manrope", sans-serif;
+        letter-spacing: -2px;
+      }
+      .title {
+        margin: 18px 0 0;
+        font: 400 34px/1.2 "DM Sans", sans-serif;
+        color: var(--soft);
+      }
+      .tagline {
+        margin: 30px 0 0;
+        font: 500 38px/1.25 "Manrope", sans-serif;
+        letter-spacing: -0.4px;
+        color: var(--accent);
+      }
+      .site {
+        margin: 30px 0 0;
+        font: 500 26px/1 "DM Sans", sans-serif;
+        letter-spacing: 0.4px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      <!-- Circuit traces: four from the left edge near the top, four from the right edge near the bottom. -->
+      <svg width="1200" height="444" viewBox="0 0 1200 444" aria-hidden="true">
+        <g class="trace">
+          <path d="M0 70 H96 L130 104 H196" />
+          <path d="M0 96 H80 L114 130 H176" />
+          <path d="M0 122 H64 L98 156 H156" />
+          <path d="M0 148 H48 L82 182 H136" />
+          <path d="M1200 374 H1104 L1070 340 H1004" />
+          <path d="M1200 348 H1120 L1086 314 H1024" />
+          <path d="M1200 322 H1136 L1102 288 H1044" />
+          <path d="M1200 296 H1152 L1118 262 H1064" />
+        </g>
+        <g class="pad">
+          <circle cx="200" cy="104" r="4" />
+          <circle cx="180" cy="130" r="4" />
+          <circle cx="160" cy="156" r="4" />
+          <circle cx="140" cy="182" r="4" />
+          <circle cx="1000" cy="340" r="4" />
+          <circle cx="1020" cy="314" r="4" />
+          <circle cx="1040" cy="288" r="4" />
+          <circle cx="1060" cy="262" r="4" />
+        </g>
+      </svg>
+      <div class="content">
+        <h1 class="name">Ioannis Tsakalidis</h1>
+        <p class="title">Computer &amp; Network Technician</p>
+        <p class="tagline">Hands-on IT.<br />Building towards smarter systems.</p>
+        <p class="site">tsakioan.com</p>
+      </div>
+    </div>
+  </body>
+</html>
