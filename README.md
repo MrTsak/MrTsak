@@ -2,51 +2,70 @@
 
 ## Hi, I'm Ioannis
 
-I'm a Computer & Network Technician based in Larissa, Greece, with professional experience in IT support, networking, hardware diagnostics and servicing Xerox and Lexmark printing systems.
+I'm a Computer & Network Technician based in Larissa, Greece, with professional experience in IT support, network infrastructure, hardware diagnostics and technical servicing of Xerox and Lexmark printing systems.
 
-Alongside my work, I'm pursuing a BSc (Hons) in Computing (Artificial Intelligence) from the University of Essex, delivered at Aegean College.
+Alongside my professional work, I'm pursuing a BSc (Hons) in Computing (Artificial Intelligence) at the University of Essex, delivered through Aegean College.
 
-I'm particularly interested in combining practical IT experience with programming, automation and intelligent systems to solve real-world technical problems.
+My interests lie at the intersection of practical IT, software development, automation and artificial intelligence. Through my projects, I explore how these technologies can be combined to solve real-world technical problems and build reliable, intelligent systems.
 
 ## Technical skills
 
-### Professional experience
+### IT & Infrastructure
 
-- IT support and hardware diagnostics
-- Networking and network infrastructure
-- Windows Server and Active Directory
-- PowerShell and remote technical support
+- Windows, Windows Server and Active Directory
+- Networking, network infrastructure and structured cabling
+- Hardware diagnostics and remote technical support
 - Printer and multifunction device management
 
-### Development and continuous learning
+### Software Development
 
-- Python and JavaScript
+- Python, JavaScript, Java and PHP
+- SQL and MySQL
 - HTML and CSS
+
+### AI & Data Analytics
+
+- Machine learning and predictive modelling
+- Statistical analysis and data visualisation
 - Pandas, NumPy and scikit-learn
-- Machine learning and data analysis
+
+### Tools & Automation
+
+- PowerShell, Git and GitHub
+- GitHub Actions, pytest and Playwright
 - Docker, VMware and Hyper-V
 
 ## Featured projects
 
 ### Personal Portfolio & IT Tools
 
-A bilingual professional portfolio featuring an interactive circuit board, practical IT utilities and automated browser testing.
+A bilingual professional portfolio combining my technical background, professional experience and software projects. It features an interactive circuit board, practical IT utilities, responsive layouts and automated cross-browser testing.
+
+- English and Greek content
+- Interactive technical utilities
+- Automated testing and continuous integration
+- Deployment through GitHub Pages
 
 **Technologies:** HTML, CSS, JavaScript, Playwright, GitHub Actions
 
 [Live website](https://tsakioan.com/) · [Source code](https://github.com/MrTsak/tsakioan-portfolio)
 
-### Diabetes Data Analysis
+### Diabetes Prediction & Data Analytics
 
-An educational machine learning project covering data preprocessing, statistical analysis, clustering, predictive modelling and interactive browser-based visualisations.
+An end-to-end educational machine learning project covering data preparation, statistical analysis, clustering, predictive modelling and model evaluation. Originally developed as a desktop application, it has evolved into a bilingual interactive web application that can also run entirely offline.
 
-- 96,128 cleaned data records
-- Random Forest and Logistic Regression
-- Best test-set ROC-AUC of 0.963
+- Analysis of 96,128 cleaned records
+- Logistic Regression, Random Forest and Generalised Additive models
+- Highest test-set ROC-AUC of 0.975
+- Interactive model comparison, sensitivity analysis and data visualisations
+- Browser-based inference and offline operation
+- Automated testing and validation of prediction consistency between Python and JavaScript
 
-**Technologies:** Python, Pandas, NumPy, scikit-learn, JavaScript, D3.js, Observable Plot
+**Technologies:** Python, Pandas, NumPy, scikit-learn, JavaScript, D3.js, Observable Plot, pytest, Playwright, GitHub Actions
 
 [Live application](https://tsakioan.com/projects/diabetes/) · [Source code](https://github.com/MrTsak/AI-Data-Analytics)
+
+Educational project. Not intended for medical use or diagnosis.
 
 ## Connect with me
 
