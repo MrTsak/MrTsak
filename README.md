@@ -50,22 +50,22 @@ A bilingual professional portfolio combining my technical background, profession
 
 [Live website](https://tsakioan.com/) · [Source code](https://github.com/MrTsak/tsakioan-portfolio)
 
-### Diabetes Prediction & Data Analytics
+### ### Diabetes Prediction & Data Analytics
 
-An end-to-end educational machine learning project covering data preparation, statistical analysis, clustering, predictive modelling and model evaluation. Originally developed as a desktop application, it has evolved into a bilingual interactive web application that can also run entirely offline.
+An end-to-end educational machine learning project, originally developed in 2025 as a Python desktop application and rebuilt in 2026 as a bilingual, interactive and offline-capable web application.
 
-- Analysis of 96,128 cleaned records
-- Logistic Regression, Random Forest and Generalised Additive models
-- Highest test-set ROC-AUC of 0.975
-- Interactive model comparison, sensitivity analysis and data visualisations
+- Analysis of 96,128 records after preprocessing
+- Logistic Regression, Random Forest and a monotone Generalised Additive Model
+- Highest test-set ROC-AUC of 0.9753
+- Interactive model comparison, calibration, sensitivity analysis and training-data coverage
 - Browser-based inference and offline operation
-- Automated testing and validation of prediction consistency between Python and JavaScript
+- Automated testing, cross-platform CI and reproducibility verification
 
 **Technologies:** Python, Pandas, NumPy, scikit-learn, JavaScript, D3.js, Observable Plot, pytest, Playwright, GitHub Actions
 
-[Live application](https://tsakioan.com/projects/diabetes/) · [Source code](https://github.com/MrTsak/AI-Data-Analytics)
+[Live application](https://tsakioan.com/projects/diabetes/) · [Source code](https://github.com/MrTsak/AI-Data-Analytics) · [V1.0.0 Release](https://github.com/MrTsak/AI-Data-Analytics/releases/tag/V1.0.0)
 
-Educational project. Not intended for medical use or diagnosis.
+*Educational project. Not clinically validated or intended for medical diagnosis.*
 
 ## Connect with me
 
