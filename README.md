@@ -50,7 +50,7 @@ A bilingual professional portfolio combining my technical background, profession
 
 [Live website](https://tsakioan.com/) · [Source code](https://github.com/MrTsak/tsakioan-portfolio)
 
-### ### Diabetes Prediction & Data Analytics
+### Diabetes Prediction & Data Analytics
 
 An end-to-end educational machine learning project, originally developed in 2025 as a Python desktop application and rebuilt in 2026 as a bilingual, interactive and offline-capable web application.
 
